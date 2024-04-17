@@ -5,9 +5,16 @@
 * [isascii][ascii]
 * [isprint][print]
 * [strlen][strlen]
-### [memset][memset]
-## [bzero][bzero]
-
+* [memset][memset]
+* [bzero][bzero]
+* [strlcpy][strlcpy]
+* [strlcat][strlcat]
+* [tolower][tolower]
+* [toupper][toupper]
+* [putchar][putchar]
+* [putstr][putstr]
+* [putendl][putendl]
+* [putnbr][putnbr]
 
 [alpha]: https://github.com/nuferron/42-libft/wiki/Character-classification
 [digit]: https://github.com/nuferron/42-libft/wiki/Character-classification
@@ -17,3 +24,11 @@
 [strlen]: https://github.com/nuferron/42-libft/wiki/Measuring-length
 [memset]: https://github.com/nuferron/42-libft/wiki/Filling-memory-with-a-constant-byte
 [bzero]: https://github.com/nuferron/42-libft/wiki/Filling-memory-with-a-constant-byte
+[strlcpy]: https://github.com/nuferron/42-libft/wiki/Size%E2%80%90bounded-string-copying-and-concatenation
+[strlcat]: https://github.com/nuferron/42-libft/wiki/Size%E2%80%90bounded-string-copying-and-concatenation
+[tolower]: https://github.com/nuferron/42-libft/wiki/Changing-letters'-case
+[toupper]: https://github.com/nuferron/42-libft/wiki/Changing-letters'-case
+[putchar]: https://github.com/nuferron/42-libft/wiki/Writing-in-specific-file-descriptors
+[putstr]: https://github.com/nuferron/42-libft/wiki/Writing-in-specific-file-descriptors
+[putendl]: https://github.com/nuferron/42-libft/wiki/Writing-in-specific-file-descriptors
+[putnbr]: https://github.com/nuferron/42-libft/wiki/Writing-in-specific-file-descriptors
