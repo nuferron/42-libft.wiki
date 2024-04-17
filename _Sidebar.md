@@ -1,4 +1,4 @@
-# Menu by functions
+# Functions
 * [isalpha][alpha]
 * [isdigit][digit]
 * [isalnum][alnum]
