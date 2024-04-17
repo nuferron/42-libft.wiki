@@ -2,7 +2,7 @@
 This wiki contains descriptions of the functions contained in libft and, in some cases, examples that, hopefully, will help to better understand their behaviour.
 
 ## How is it organized?
-Similar functions have been put in the same pages to help understanding their similarities and differences.
+You can find two sidebars: _Pages_ and _Functions_. Pages are named after the concept that makes the functions in that page similar. Here's the wiki's organization detailed:
 
 * Character classification
   * isalpha
