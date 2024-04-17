@@ -1,12 +1,12 @@
 # Menu by functions
- [isalpha][alpha]
+* [isalpha][alpha]
 * [isdigit][digit]
 * [isalnum][alnum]
 * [isascii][ascii]
 * [isprint][print]
 * [strlen][strlen]
-* [memset][memset]
-* [bzero][bzero]
+### [memset][memset]
+## [bzero][bzero]
 
 
 [alpha]: https://github.com/nuferron/42-libft/wiki/Character-classification
