@@ -1,5 +1,3 @@
-## Character classification
-
 These functions receive an integer c and check if it belongs to a certain character class (i.e. isalpha checks if c is a letter). All these functions are included in the [ctype.h](https://www.tutorialspoint.com/c_standard_library/ctype_h.htm) header.
 
 ### int isalpha(int c)
